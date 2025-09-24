@@ -1,0 +1,37 @@
+{
+  "id": "system-design",
+  "title": "System Design",
+  "description": "Core concepts for system design interviews",
+  "cards": [
+    {
+      "id": "sd-1",
+      "question": "What is horizontal vs vertical scaling?",
+      "answer": "Horizontal scaling (scale out) adds more servers to handle load. Vertical scaling (scale up) adds more power to existing servers. Horizontal is generally more cost-effective and fault-tolerant."
+    },
+    {
+      "id": "sd-2",
+      "question": "What is a load balancer?",
+      "answer": "A load balancer distributes incoming network traffic across multiple servers to ensure no single server becomes overwhelmed, improving responsiveness and availability."
+    },
+    {
+      "id": "sd-3",
+      "question": "What is database sharding?",
+      "answer": "Sharding is a database partitioning technique that splits large databases into smaller, more manageable pieces called shards, distributed across multiple servers."
+    },
+    {
+      "id": "sd-4",
+      "question": "What is caching and why is it important?",
+      "answer": "Caching stores frequently accessed data in fast storage (like memory) to reduce latency and database load. It's crucial for improving system performance and user experience."
+    },
+    {
+      "id": "sd-5",
+      "question": "What is the CAP theorem?",
+      "answer": "CAP theorem states that a distributed system can only guarantee two of three properties: Consistency, Availability, and Partition tolerance. You must choose which to prioritize."
+    },
+    {
+      "id": "sd-6",
+      "question": "What is eventual consistency?",
+      "answer": "Eventual consistency means that given enough time without new updates, all replicas of data will converge to the same value. It's a trade-off for availability in distributed systems."
+    }
+  ]
+}
